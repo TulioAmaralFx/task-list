@@ -1,61 +1,61 @@
-# Task Management Application
+# Aplicativo de Gerenciamento de Tarefas
 
-This is a simple task management application built with Laravel for educational purposes.
+Este é um aplicativo simples de gerenciamento de tarefas desenvolvido com Laravel para fins educacionais.
 
-## Prerequisites
+## Pré-requisitos
 
-- PHP 8.3 or higher
+- PHP 8.3 ou superior
 - Composer
-- SQLite (default database)
-- Node.js and npm (for frontend assets)
+- SQLite (banco de dados padrão)
+- Node.js e npm (para recursos do frontend)
 
-## Setup
+## Configuração
 
-1. Clone the repository:
-   ```
-   git clone https://github.com/yourusername/task-management.git
-   cd task-management
-   ```
+1. Clone o repositório:
+```
+git clone https://github.com/seunomedeusuario/gerenciamento-de-tarefas.git
+cd gerenciamento-de-tarefas
+```
 
-2. Install PHP dependencies:
-   ```
-   composer install
-   ```
+2. Instale as dependências do PHP:
+```
+composer install
+```
 
-3. Copy the `.env.example` file to `.env`:
-   ```
-   cp .env.example .env
-   ```
-   The default configuration uses SQLite, so no additional database setup is required.
+3. Copie o arquivo `.env.example` para `.env`:
+```
+cp .env.example .env
+```
+A configuração padrão usa SQLite, portanto, nenhuma configuração adicional de banco de dados é necessária.
 
-4. Generate application key:
-   ```
-   php artisan key:generate
-   ```
+4. Gerar a chave do aplicativo:
+```
+php artisan key:generate
+```
 
-5. Run database migrations and seed the database:
-   ```
-   php artisan migrate --seed
-   ```
+5. Executar migrações de banco de dados e propagar o banco de dados:
+```
+php artisan migrate --seed
+```
 
-6. Install and compile frontend assets:
-   ```
-   npm install
-   npm run dev
-   ```
+6. Instalar e compilar os recursos do frontend:
+```
+npm install
+npm run dev
+```
 
-7. Start the development server:
-   ```
-   php artisan serve
-   ```
+7. Iniciar o servidor de desenvolvimento:
+```
+php artisan serve
+```
 
-The application should now be running at `http://localhost:8000`.
+O aplicativo agora deve estar em execução em `http://localhost:8000`.
 
-## Features
+##Recursos
 
-- Create, read, update, and delete tasks
-- Mark tasks as complete/incomplete
-- Paginated task list
-- Form validation
+- Criar, ler, atualizar e excluir tarefas
+- Marcar tarefas como completas/incompletas
+- Lista de tarefas paginada
+- Validação de formulários
 
-This project is intended for educational purposes to demonstrate basic Laravel functionality and CRUD operations.
+Este projeto tem fins educacionais para demonstrar as funcionalidades básicas do Laravel e as operações CRUD.
